@@ -1,51 +1,51 @@
 {
   "lgu": {
-    "name": "Los Baños",
-    "fullName": "Municipality of Los Baños",
-    "province": "Laguna",
-    "districtEngineeringOffice": "Laguna 2nd DEO",
-    "region": "Region IV-A",
-    "regionCode": "CALABARZON",
-    "type": "municipality",
+    "name": "Iligan City",
+    "fullName": "City of Iligan",
+    "province": "Lanao del Norte",
+    "districtEngineeringOffice": "Lanao del Norte 1st DEO",
+    "region": "Region X",
+    "regionCode": "Northern Mindanao",
+    "type": "city",
     "logoPath": "/logos/png/betterlb-blue.png",
-    "officialWebsite": "https://losbanos.gov.ph",
-    "provinceWebsite": "https://laguna.gov.ph"
+    "officialWebsite": "https://iliganicity.gov.ph",
+    "provinceWebsite": "https://lanaodelnorte.gov.ph"
   },
   "portal": {
-    "name": "BetterLB",
-    "domain": "betterlb.org",
-    "baseUrl": "https://betterlb.org",
-    "tagline": "Community Powered Los Baños Portal",
-    "description": "Community-powered portal of the Municipality of Los Baños.",
+    "name": "BetterIligan",
+    "domain": "betteriligan.org",
+    "baseUrl": "https://betteriligan.org",
+    "tagline": "Community Powered Iligan City Portal",
+    "description": "Community-powered portal of the City of Iligan.",
     "brandColor": "#0066eb",
     "navbarTagline": "A Community-run portal for",
-    "footerBrandName": "Better Los Baños",
+    "footerBrandName": "Better Iligan City",
     "footerTagline": "Community Civic Portal",
     "logoWhitePath": "/logos/webp/betterlb-white-outline.webp"
   },
   "location": {
     "coordinates": {
-      "lat": 14.1763,
-      "lon": 121.2219
+      "lat": 8.22609,
+      "lon": 124.25176
     },
     "weather": {
-      "defaultCity": "Los Baños"
+      "defaultCity": "Iligan City"
     }
   },
   "transparency": {
     "procurement": {
-      "organizationName": "MUNICIPALITY OF LOS BAÑOS, LAGUNA",
+      "organizationName": "CITY OF ILIGAN, LANAO DEL NORTE",
       "externalDashboard": "https://transparency.bettergov.ph/organizations/"
     },
     "infrastructure": {
-      "searchString": "Los Baños",
-      "exactMatchTargets": ["los baños", "los banos"]
+      "searchString": "Iligan City",
+      "exactMatchTargets": ["iligan city", "iligan"]
     }
   },
   "dataPaths": {
-    "departments": "src/data/lgu/losbanos/directory/departments.json",
-    "barangays": "src/data/lgu/losbanos/directory/barangays.json",
-    "services": "src/data/lgu/losbanos/services/categories"
+    "departments": "src/data/lgu/iligan/directory/departments.json",
+    "barangays": "src/data/lgu/iligan/directory/barangays.json",
+    "services": "src/data/lgu/iligan/services/categories"
   },
   "features": {
     "openLGU": true,
